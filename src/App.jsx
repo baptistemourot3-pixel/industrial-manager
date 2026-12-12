@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 
 import Sidebar from './components/Sidebar'
 
@@ -15,8 +15,7 @@ import './App.css'
 
 function App() {
   return (
-    <BrowserRouter>
-
+    <HashRouter>
       <div className="app">
 
         <Sidebar />
@@ -36,8 +35,7 @@ function App() {
         </main>
 
       </div>
-
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
